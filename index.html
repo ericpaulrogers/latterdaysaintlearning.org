@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latter-day Saint Learning Profile — Coming in 2027</title>
+<meta name="description" content="A free, independent way to see what you understand about Latter-day Saint teachings, topic by topic, and where to study next. Opening January 2027.">
+<link rel="canonical" href="https://latterdaysaintlearning.org/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://latterdaysaintlearning.org/">
+<meta property="og:title" content="Latter-day Saint Learning Profile">
+<meta property="og:description" content="See what you understand about Latter-day Saint teachings, topic by topic, and where to study next. Free and independent. Opening January 2027.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1f2a3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a3a'/%3E%3Crect x='14' y='34' width='7' height='16' rx='2' fill='%23d9b56c'/%3E%3Crect x='25' y='24' width='7' height='26' rx='2' fill='%23d9b56c'/%3E%3Crect x='36' y='30' width='7' height='20' rx='2' fill='%23d9b56c'/%3E%3Crect x='47' y='16' width='7' height='34' rx='2' fill='%23d9b56c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1f2a3a; --ink-2:#2c3a4f; --paper:#f7f3ec; --paper-2:#efe8dc;
+    --gold:#c79a45; --gold-soft:#d9b56c; --muted:#5e6878; --line:#e2d9c9;
+    --serif:"Fraunces", Georgia, "Times New Roman", serif;
+    --sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:var(--sans); color:var(--ink); background:var(--paper);
+    background-image:
+      radial-gradient(1200px 600px at 85% -10%, rgba(199,154,69,.14), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(31,42,58,.08), transparent 60%);
+    min-height:100vh; background-attachment:fixed; display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased; line-height:1.6;
+  }
+  header{
+    display:flex; justify-content:space-between; align-items:center; gap:1rem;
+    padding:1.4rem clamp(1.25rem,5vw,4rem); font-size:.82rem; color:var(--muted);
+  }
+  .mark{display:flex; align-items:center; gap:.6rem; color:var(--ink); font-weight:500; letter-spacing:.01em; text-decoration:none}
+  .mark svg{width:28px;height:28px;flex:none}
+  .indep{text-align:right}
+  main{
+    flex:1; display:grid; grid-template-columns:1.15fr .85fr; align-items:center;
+    gap:clamp(2rem,6vw,5rem); padding:clamp(1.5rem,5vw,4rem) clamp(1.25rem,5vw,4rem) clamp(3rem,6vw,5rem);
+    max-width:1200px; width:100%; margin:0 auto;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:.55rem; font-size:.78rem; font-weight:500;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+  }
+  .eyebrow::before{content:""; width:28px; height:1px; background:var(--gold)}
+  h1{
+    font-family:var(--serif); font-weight:600; font-size:clamp(2.4rem,5.4vw,4.2rem);
+    line-height:1.05; letter-spacing:-.015em; margin:1.1rem 0 1.4rem; color:var(--ink);
+  }
+  h1 em{font-style:normal; color:var(--gold)}
+  .lede{font-size:clamp(1.05rem,1.6vw,1.22rem); color:var(--ink-2); max-width:34em}
+  .audience{margin-top:1rem; color:var(--muted); font-size:.98rem; max-width:34em}
+  .opening{
+    margin-top:2.2rem; display:inline-flex; align-items:center; gap:.9rem;
+    padding:.85rem 1.25rem; border:1px solid var(--line); border-radius:999px;
+    background:rgba(255,255,255,.55); backdrop-filter:blur(4px); font-size:.95rem;
+  }
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(199,154,69,.5);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(199,154,69,.45)}70%{box-shadow:0 0 0 10px rgba(199,154,69,0)}100%{box-shadow:0 0 0 0 rgba(199,154,69,0)}}
+  .opening strong{font-weight:500}
+  .points{list-style:none; margin-top:2.4rem; display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem; max-width:40em}
+  .points li{border-top:1px solid var(--line); padding-top:.9rem; font-size:.9rem; color:var(--muted)}
+  .points b{display:block; font-family:var(--serif); font-weight:600; font-size:1.05rem; color:var(--ink); margin-bottom:.2rem}
+
+  /* profile card */
+  .card{
+    position:relative; background:var(--ink); color:#e9e4da; border-radius:22px;
+    padding:2rem 1.9rem 1.7rem; box-shadow:0 30px 60px -25px rgba(31,42,58,.45), 0 2px 0 rgba(255,255,255,.04) inset;
+    overflow:hidden;
+  }
+  .card::after{
+    content:""; position:absolute; inset:auto -30% -45% auto; width:320px; height:320px; border-radius:50%;
+    background:radial-gradient(circle, rgba(217,181,108,.22), transparent 65%);
+  }
+  .card-top{display:flex; justify-content:space-between; align-items:baseline; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:#a9b2c0}
+  .card h2{font-family:var(--serif); font-weight:400; font-size:1.45rem; margin:.5rem 0 1.6rem; color:#fff}
+  .bars{display:grid; gap:1rem}
+  .bar{display:grid; grid-template-columns:1fr; gap:.4rem}
+  .bar-label{display:flex; justify-content:space-between; align-items:center; font-size:.82rem; color:#c9cfd8}
+  .track{height:8px; border-radius:99px; background:rgba(255,255,255,.08); overflow:hidden}
+  .fill{height:100%; border-radius:99px; background:linear-gradient(90deg,var(--gold),var(--gold-soft)); width:0; animation:grow 1.6s cubic-bezier(.2,.8,.2,1) forwards}
+  .fill.dim{background:linear-gradient(90deg,#6f7d92,#95a2b5)}
+  .bar:nth-child(1) .fill{--w:82%; animation-delay:.2s}
+  .bar:nth-child(2) .fill{--w:64%; animation-delay:.35s}
+  .bar:nth-child(3) .fill{--w:41%; animation-delay:.5s}
+  .bar:nth-child(4) .fill{--w:73%; animation-delay:.65s}
+  @keyframes grow{to{width:var(--w)}}
+  .skel{display:inline-block; height:.6em; border-radius:4px; background:rgba(255,255,255,.14); vertical-align:middle}
+  .card-foot{margin-top:1.6rem; padding-top:1rem; border-top:1px solid rgba(255,255,255,.08); font-size:.8rem; color:#a9b2c0; display:flex; gap:.5rem; align-items:center}
+  .card-foot svg{flex:none}
+
+  footer{
+    border-top:1px solid var(--line); background:var(--paper-2);
+    padding:1.6rem clamp(1.25rem,5vw,4rem); font-size:.8rem; color:var(--muted);
+  }
+  .foot-inner{max-width:1200px; margin:0 auto; display:grid; grid-template-columns:2fr 1fr; gap:2rem; align-items:start}
+  .foot-inner p + p{margin-top:.5rem}
+  .foot-right{text-align:right}
+
+  @media (max-width:880px){
+    main{grid-template-columns:1fr}
+    .card{max-width:440px}
+    .points{grid-template-columns:1fr; gap:.8rem}
+    .foot-inner{grid-template-columns:1fr}
+    .foot-right{text-align:left}
+    .indep{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .fill{animation:none; width:var(--w)}
+    .dot{animation:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="mark" href="/" aria-label="Latter-day Saint Learning Profile home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f2a3a"/><rect x="14" y="34" width="7" height="16" rx="2" fill="#d9b56c"/><rect x="25" y="24" width="7" height="26" rx="2" fill="#d9b56c"/><rect x="36" y="30" width="7" height="20" rx="2" fill="#d9b56c"/><rect x="47" y="16" width="7" height="34" rx="2" fill="#d9b56c"/></svg>
+    Latter-day Saint Learning Profile
+  </a>
+  <span class="indep">An independent project · Not affiliated with the Church</span>
+</header>
+
+<main>
+  <section>
+    <span class="eyebrow">Coming soon</span>
+    <h1>See what you understand,<br>and where to <em>study next.</em></h1>
+    <p class="lede">A short, free profile of your understanding of Latter-day Saint teachings, topic by topic. It points you toward passages and lessons to explore without handing you the answers, and you can come back and measure your growth as often as you like.</p>
+    <p class="audience">For members, former members, people of other faiths or none, and anyone who is curious.</p>
+
+    <div class="opening" role="status">
+      <span class="dot" aria-hidden="true"></span>
+      <span><strong>Opening January 2027</strong> &nbsp;·&nbsp; latterdaysaintlearning.org</span>
+    </div>
+
+    <ul class="points">
+      <li><b>Understanding, not recall</b>Questions ask you to explain and apply, not to recite.</li>
+      <li><b>Guidance, not grades</b>Strengths and topics to explore, with places to study.</li>
+      <li><b>Open and free</b>No ads, no accounts required, and methods published openly.</li>
+    </ul>
+  </section>
+
+  <aside class="card" aria-label="Illustration of a sample learning profile">
+    <div class="card-top"><span>Sample profile</span><span>Preview</span></div>
+    <h2>Your strengths &amp; topics to explore</h2>
+    <div class="bars">
+      <div class="bar"><div class="bar-label"><span class="skel" style="width:46%"></span><span>Strong</span></div><div class="track"><div class="fill"></div></div></div>
+      <div class="bar"><div class="bar-label"><span class="skel" style="width:58%"></span><span>Growing</span></div><div class="track"><div class="fill"></div></div></div>
+      <div class="bar"><div class="bar-label"><span class="skel" style="width:38%"></span><span>To explore</span></div><div class="track"><div class="fill dim"></div></div></div>
+      <div class="bar"><div class="bar-label"><span class="skel" style="width:52%"></span><span>Strong</span></div><div class="track"><div class="fill"></div></div></div>
+    </div>
+    <div class="card-foot">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7"/></svg>
+      Each topic links to suggested passages and lessons.
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <p>This is an independent project. It is not affiliated with, sponsored by, or endorsed by The Church of Jesus Christ of Latter-day Saints, and it does not speak for the Church. Church names and publications are referred to only to identify the sources that questions and study suggestions cite. Results, study suggestions, and AI answers on this site are not official statements of Church doctrine or policy.</p>
+    </div>
+    <div class="foot-right">
+      <p>Free and noncommercial.</p>
+      <p>&copy; <span id="yr">2026</span> Latter-day Saint Learning Profile</p>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
