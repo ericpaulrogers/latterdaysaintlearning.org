@@ -12,14 +12,14 @@
 <meta property="og:description" content="See what you understand about Latter-day Saint teachings, topic by topic, and where to study next. Free and independent. Opening January 2027.">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#1f2a3a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a3a'/%3E%3Crect x='14' y='34' width='7' height='16' rx='2' fill='%23d9b56c'/%3E%3Crect x='25' y='24' width='7' height='26' rx='2' fill='%23d9b56c'/%3E%3Crect x='36' y='30' width='7' height='20' rx='2' fill='%23d9b56c'/%3E%3Crect x='47' y='16' width='7' height='34' rx='2' fill='%23d9b56c'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a3a'/%3E%3Crect x='14' y='34' width='7' height='16' rx='2' fill='%23d98a62'/%3E%3Crect x='25' y='24' width='7' height='26' rx='2' fill='%23d98a62'/%3E%3Crect x='36' y='30' width='7' height='20' rx='2' fill='%23d98a62'/%3E%3Crect x='47' y='16' width='7' height='34' rx='2' fill='%23d98a62'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#1f2a3a; --ink-2:#2c3a4f; --paper:#f7f3ec; --paper-2:#efe8dc;
-    --gold:#c79a45; --gold-soft:#d9b56c; --muted:#5e6878; --line:#e2d9c9;
+    --gold:#b4532a; --gold-soft:#d98a62; --muted:#5e6878; --line:#e2d9c9;
     --serif:"Fraunces", Georgia, "Times New Roman", serif;
     --sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
@@ -27,10 +27,7 @@
   html,body{height:100%}
   body{
     font-family:var(--sans); color:var(--ink); background:var(--paper);
-    background-image:
-      radial-gradient(1200px 600px at 85% -10%, rgba(199,154,69,.14), transparent 60%),
-      radial-gradient(900px 500px at -10% 110%, rgba(31,42,58,.08), transparent 60%);
-    min-height:100vh; background-attachment:fixed; display:flex; flex-direction:column;
+    min-height:100vh; display:flex; flex-direction:column;
     -webkit-font-smoothing:antialiased; line-height:1.6;
   }
   header{
@@ -62,8 +59,8 @@
     padding:.85rem 1.25rem; border:1px solid var(--line); border-radius:999px;
     background:rgba(255,255,255,.55); backdrop-filter:blur(4px); font-size:.95rem;
   }
-  .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(199,154,69,.5);animation:pulse 2.4s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(199,154,69,.45)}70%{box-shadow:0 0 0 10px rgba(199,154,69,0)}100%{box-shadow:0 0 0 0 rgba(199,154,69,0)}}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(180,83,42,.4);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(180,83,42,.40)}70%{box-shadow:0 0 0 10px rgba(180,83,42,0)}100%{box-shadow:0 0 0 0 rgba(180,83,42,0)}}
   .opening strong{font-weight:500}
   .points{list-style:none; margin-top:2.4rem; display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem; max-width:40em}
   .points li{border-top:1px solid var(--line); padding-top:.9rem; font-size:.9rem; color:var(--muted)}
@@ -74,10 +71,6 @@
     position:relative; background:var(--ink); color:#e9e4da; border-radius:22px;
     padding:2rem 1.9rem 1.7rem; box-shadow:0 30px 60px -25px rgba(31,42,58,.45), 0 2px 0 rgba(255,255,255,.04) inset;
     overflow:hidden;
-  }
-  .card::after{
-    content:""; position:absolute; inset:auto -30% -45% auto; width:320px; height:320px; border-radius:50%;
-    background:radial-gradient(circle, rgba(217,181,108,.22), transparent 65%);
   }
   .card-top{display:flex; justify-content:space-between; align-items:baseline; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:#a9b2c0}
   .card h2{font-family:var(--serif); font-weight:400; font-size:1.45rem; margin:.5rem 0 1.6rem; color:#fff}
@@ -110,7 +103,8 @@
     .points{grid-template-columns:1fr; gap:.8rem}
     .foot-inner{grid-template-columns:1fr}
     .foot-right{text-align:left}
-    .indep{display:none}
+    header{flex-wrap:wrap}
+    .indep{text-align:left; width:100%; font-size:.75rem}
   }
   @media (prefers-reduced-motion:reduce){
     .fill{animation:none; width:var(--w)}
@@ -122,10 +116,10 @@
 
 <header>
   <a class="mark" href="/" aria-label="Latter-day Saint Learning Profile home">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f2a3a"/><rect x="14" y="34" width="7" height="16" rx="2" fill="#d9b56c"/><rect x="25" y="24" width="7" height="26" rx="2" fill="#d9b56c"/><rect x="36" y="30" width="7" height="20" rx="2" fill="#d9b56c"/><rect x="47" y="16" width="7" height="34" rx="2" fill="#d9b56c"/></svg>
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f2a3a"/><rect x="14" y="34" width="7" height="16" rx="2" fill="#d98a62"/><rect x="25" y="24" width="7" height="26" rx="2" fill="#d98a62"/><rect x="36" y="30" width="7" height="20" rx="2" fill="#d98a62"/><rect x="47" y="16" width="7" height="34" rx="2" fill="#d98a62"/></svg>
     Latter-day Saint Learning Profile
   </a>
-  <span class="indep">An independent project · Not affiliated with the Church</span>
+  <span class="indep">Independent project · Not affiliated with The Church of Jesus Christ of Latter-day Saints</span>
 </header>
 
 <main>
